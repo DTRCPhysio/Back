@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
 <head>
   <meta charset="UTF-8">
-  <title>SBST + RMDQ 綜合評估</title>
+  <title>SBST 評估</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <style>
@@ -122,15 +122,7 @@
 </head>
 <body>
 
-<div class="container">
-  <h1>背痛綜合評估：SBST + RMDQ</h1>
-  <p style="text-align:center; font-size:0.95rem; color:#555;">
-    請先完成以下兩個量表（SBST 與 RMDQ），再按「展示給治療師」。<br>
-    分數將在輸入密碼後於同一個視窗中分開顯示。
-  </p>
 
-  <!-- SBST 區塊 -->
-  <div class="section" id="sbst-section">
     <h2>背痛風險篩檢問卷（SBST）</h2>
     <p>請根據您過去兩周的情況，選擇最符合的答案。</p>
 
@@ -221,162 +213,8 @@
         </td>
       </tr>
     </table>
-  </div>
+ 
 
-  <!-- RMDQ 區塊（24 題，是/否）-->
-  <div class="section" id="rmdq-section">
-    <h2>Roland-Morris Disability Questionnaire（RMDQ）</h2>
-    <p>以下陳述若符合您今天因背痛的情況，請勾選「是」。</p>
-
-    <table>
-      <tr><th style="width:40px;">題號</th><th>陳述</th><th>回答</th></tr>
-
-      <!-- 這裡使用標準 RMDQ 24 題的中文版本語意（可按需要微調用詞） -->
-      <tr><td>1</td><td>因為背痛，我改變了平常的一些活動。</td>
-        <td class="options">
-          <label><input type="radio" name="rmdq_q1" value="1">是</label>
-          <label><input type="radio" name="rmdq_q1" value="0">否</label>
-        </td></tr>
-
-      <tr><td>2</td><td>因為背痛，我走路比平常慢。</td>
-        <td class="options">
-          <label><input type="radio" name="rmdq_q2" value="1">是</label>
-          <label><input type="radio" name="rmdq_q2" value="0">否</label>
-        </td></tr>
-
-      <tr><td>3</td><td>因為背痛，我拿東西時必須小心。</td>
-        <td class="options">
-          <label><input type="radio" name="rmdq_q3" value="1">是</label>
-          <label><input type="radio" name="rmdq_q3" value="0">否</label>
-        </td></tr>
-
-      <tr><td>4</td><td>因為背痛，我只站一小段時間就需要坐下來休息。</td>
-        <td class="options">
-          <label><input type="radio" name="rmdq_q4" value="1">是</label>
-          <label><input type="radio" name="rmdq_q4" value="0">否</label>
-        </td></tr>
-
-      <tr><td>5</td><td>因為背痛，我只坐一小段時間就需要起來活動。</td>
-        <td class="options">
-          <label><input type="radio" name="rmdq_q5" value="1">是</label>
-          <label><input type="radio" name="rmdq_q5" value="0">否</label>
-        </td></tr>
-
-      <tr><td>6</td><td>因為背痛，我躺下來比較舒服。</td>
-        <td class="options">
-          <label><input type="radio" name="rmdq_q6" value="1">是</label>
-          <label><input type="radio" name="rmdq_q6" value="0">否</label>
-        </td></tr>
-
-      <tr><td>7</td><td>因為背痛，我必須扶著東西才站得起來。</td>
-        <td class="options">
-          <label><input type="radio" name="rmdq_q7" value="1">是</label>
-          <label><input type="radio" name="rmdq_q7" value="0">否</label>
-        </td></tr>
-
-      <tr><td>8</td><td>因為背痛，我試著避免彎腰或跪下。</td>
-        <td class="options">
-          <label><input type="radio" name="rmdq_q8" value="1">是</label>
-          <label><input type="radio" name="rmdq_q8" value="0">否</label>
-        </td></tr>
-
-      <tr><td>9</td><td>因為背痛，我更常待在家裡。</td>
-        <td class="options">
-          <label><input type="radio" name="rmdq_q9" value="1">是</label>
-          <label><input type="radio" name="rmdq_q9" value="0">否</label>
-        </td></tr>
-
-      <tr><td>10</td><td>因為背痛，我穿衣服比較慢。</td>
-        <td class="options">
-          <label><input type="radio" name="rmdq_q10" value="1">是</label>
-          <label><input type="radio" name="rmdq_q10" value="0">否</label>
-        </td></tr>
-
-      <tr><td>11</td><td>因為背痛，我只拿輕的東西。</td>
-        <td class="options">
-          <label><input type="radio" name="rmdq_q11" value="1">是</label>
-          <label><input type="radio" name="rmdq_q11" value="0">否</label>
-        </td></tr>
-
-      <tr><td>12</td><td>因為背痛，我躺在床上大部分時間。</td>
-        <td class="options">
-          <label><input type="radio" name="rmdq_q12" value="1">是</label>
-          <label><input type="radio" name="rmdq_q12" value="0">否</label>
-        </td></tr>
-
-      <tr><td>13</td><td>因為背痛，我需要別人幫忙做一些事情。</td>
-        <td class="options">
-          <label><input type="radio" name="rmdq_q13" value="1">是</label>
-          <label><input type="radio" name="rmdq_q13" value="0">否</label>
-        </td></tr>
-
-      <tr><td>14</td><td>因為背痛，我會抓著家具移動。</td>
-        <td class="options">
-          <label><input type="radio" name="rmdq_q14" value="1">是</label>
-          <label><input type="radio" name="rmdq_q14" value="0">否</label>
-        </td></tr>
-
-      <tr><td>15</td><td>因為背痛，我走路時會跛行。</td>
-        <td class="options">
-          <label><input type="radio" name="rmdq_q15" value="1">是</label>
-          <label><input type="radio" name="rmdq_q15" value="0">否</label>
-        </td></tr>
-
-      <tr><td>16</td><td>因為背痛，我早上起床比較慢。</td>
-        <td class="options">
-          <label><input type="radio" name="rmdq_q16" value="1">是</label>
-          <label><input type="radio" name="rmdq_q16" value="0">否</label>
-        </td></tr>
-
-      <tr><td>17</td><td>因為背痛，我彎腰或跪下時會小心。</td>
-        <td class="options">
-          <label><input type="radio" name="rmdq_q17" value="1">是</label>
-          <label><input type="radio" name="rmdq_q17" value="0">否</label>
-        </td></tr>
-
-      <tr><td>18</td><td>因為背痛，我坐著時會用手撐著椅子起身。</td>
-        <td class="options">
-          <label><input type="radio" name="rmdq_q18" value="1">是</label>
-          <label><input type="radio" name="rmdq_q18" value="0">否</label>
-        </td></tr>
-
-      <tr><td>19</td><td>因為背痛，我會經常改變姿勢以減輕不適。</td>
-        <td class="options">
-          <label><input type="radio" name="rmdq_q19" value="1">是</label>
-          <label><input type="radio" name="rmdq_q19" value="0">否</label>
-        </td></tr>
-
-      <tr><td>20</td><td>因為背痛，我很難集中精神。</td>
-        <td class="options">
-          <label><input type="radio" name="rmdq_q20" value="1">是</label>
-          <label><input type="radio" name="rmdq_q20" value="0">否</label>
-        </td></tr>
-
-      <tr><td>21</td><td>因為背痛，我感到情緒低落。</td>
-        <td class="options">
-          <label><input type="radio" name="rmdq_q21" value="1">是</label>
-          <label><input type="radio" name="rmdq_q21" value="0">否</label>
-        </td></tr>
-
-      <tr><td>22</td><td>因為背痛，我覺得自己不能享受生活。</td>
-        <td class="options">
-          <label><input type="radio" name="rmdq_q22" value="1">是</label>
-          <label><input type="radio" name="rmdq_q22" value="0">否</label>
-        </td></tr>
-
-      <tr><td>23</td><td>因為背痛，我覺得自己是個病人。</td>
-        <td class="options">
-          <label><input type="radio" name="rmdq_q23" value="1">是</label>
-          <label><input type="radio" name="rmdq_q23" value="0">否</label>
-        </td></tr>
-
-      <tr><td>24</td><td>因為背痛，我覺得未來不會好轉。</td>
-        <td class="options">
-          <label><input type="radio" name="rmdq_q24" value="1">是</label>
-          <label><input type="radio" name="rmdq_q24" value="0">否</label>
-        </td></tr>
-    </table>
-  </div>
 
   <div class="btn-row">
     <button type="button" onclick="passwordGate()">展示給治療師</button>
@@ -447,21 +285,6 @@ function calculateSBST() {
   };
 }
 
-// RMDQ 計分（24 題，是=1，否=0）
-function calculateRMDQ() {
-  let total = 0;
-
-  for (let i = 1; i <= 24; i++) {
-    const selected = document.querySelector(`input[name="rmdq_q${i}"]:checked`);
-    if (!selected) {
-      return { ok: false, message: "RMDQ 尚有題目未完成。" };
-    }
-    total += parseInt(selected.value, 10);
-  }
-
-  return { ok: true, total };
-}
-
 // 密碼門檻
 function passwordGate() {
   const warning = document.getElementById("warning");
@@ -481,12 +304,6 @@ function passwordGate() {
     return;
   }
 
-  // 計算 RMDQ
-  const rmdqResult = calculateRMDQ();
-  if (!rmdqResult.ok) {
-    warning.textContent = rmdqResult.message;
-    return;
-  }
 
   // 顯示結果
   document.getElementById("sbstTotalText").textContent =
